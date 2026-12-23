@@ -1,0 +1,4 @@
+[submodule "applications/luci-app-netspeedtest"]
+	path = applications/luci-app-netspeedtest
+	url = https://github.com/muink/luci-app-netspeedtest.git
+	branch = master
