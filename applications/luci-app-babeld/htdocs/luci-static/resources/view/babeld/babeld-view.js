@@ -231,6 +231,7 @@ return view.extend({
 				});
 		});
 	},
+
 	render() {
 		return this.action_babeld()
 			.then(function (result) {

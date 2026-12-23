@@ -68,9 +68,9 @@ o.validate = port_validate
 
 ---- UDP No Redir Ports
 o = s:option(Value, "udp_no_redir_ports", translate("UDP No Redir Ports"),
-			 "<font color='red'>" .. translate(
-				 "Fill in the ports you don't want to be forwarded by the agent, with the highest priority.") ..
-				 "</font>")
+			"<font color='red'>" .. translate(
+				"Fill in the ports you don't want to be forwarded by the agent, with the highest priority.") ..
+				"</font>")
 o.default = "disable"
 o:value("disable", translate("No patterns are used"))
 o:value("1:65535", translate("All"))
@@ -117,15 +117,8 @@ o.default = "1"
 o:value("0", "Iptables")
 o:value("1", "Nftables")
 
----- Check the transparent proxy component
-local handle = io.popen("lsmod")
-local mods = ""
-if handle then
-	mods = handle:read("*a") or ""
-	handle:close()
-end
-
-if (mods:find("REDIRECT") and mods:find("TPROXY")) or (mods:find("nft_redir") and mods:find("nft_tproxy")) then
+local has_tproxy, has_ipv6_tproxy = api.get_transparent_proxy_support()
+if has_tproxy then
 	o = s:option(ListValue, "tcp_proxy_way", translate("TCP Proxy Way"))
 	o.default = "redirect"
 	o:value("redirect", "REDIRECT")
@@ -143,8 +136,7 @@ if (mods:find("REDIRECT") and mods:find("TPROXY")) or (mods:find("nft_redir") an
 		self.map:set(section, "tcp_proxy_way", value)
 	end
 
-	if mods:find("ip6table_mangle") or mods:find("nft_tproxy") then
-		---- IPv6 TProxy
+	if has_ipv6_tproxy then
 		o = s:option(Flag, "ipv6_tproxy", translate("IPv6 TProxy"),
 					"<font color='red'>" .. translate(
 						"Experimental feature. Make sure that your node supports IPv6.") ..
@@ -160,6 +152,11 @@ o.default = 0
 o = s:option(Flag, "accept_icmpv6", translate("Hijacking ICMPv6 (IPv6 PING)"))
 o:depends("ipv6_tproxy", true)
 o.default = 0
+
+o = s:option(Flag, "lan_ip_direct", translate("Local LAN IP Auto Direct"))
+o.default = 1
+o.rmempty = false
+o.description = translate("Automatically add the IP ranges of the router's LAN interface to the direct list, so that traffic to them bypasses the core.")
 
 if has_xray then
 	s_xray = m:section(NamedSection, "@global_xray[0]", "global_xray", "Xray " .. translate("Settings"))
@@ -196,7 +193,7 @@ if has_xray then
 	o.default = 0
 	o.description = translate("Override the connection destination address with the sniffed domain.<br />Otherwise use sniffed domain for routing only.<br />If using shunt nodes, configure the domain shunt rules correctly.")
 
-	local domains_excluded = string.format("/usr/share/%s/domains_excluded", m.config)
+	local domains_excluded = string.format("/etc/%s/rules/domains_excluded", m.config)
 	o = s_xray:option(TextValue, "excluded_domains", translate("Excluded Domains"), translate("If the traffic sniffing result is in this list, the destination address will not be overridden."))
 	o.rows = 15
 	o.wrap = "off"

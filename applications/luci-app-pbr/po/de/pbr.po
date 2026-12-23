@@ -1,14 +1,14 @@
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-05-02 19:29+0000\n"
-"Last-Translator: ssantos <ssantos@web.de>\n"
+"PO-Revision-Date: 2026-11-04 16:54+0000\n"
+"Last-Translator: Dirk Brenken <dibdot@users.noreply.hosted.weblate.org>\n"
 "Language-Team: German <https://hosted.weblate.org/projects/openwrt/"
 "luciapplicationspbr/de/>\n"
 "Language: de\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.17.1\n"
+"X-Generator: Weblate 2026.11.1.dev0\n"
 
 #: applications/luci-app-pbr/htdocs/luci-static/resources/pbr/status.js:320
 #: applications/luci-app-pbr/htdocs/luci-static/resources/pbr/status.js:453
@@ -594,7 +594,7 @@ msgstr ""
 
 #: applications/luci-app-pbr/htdocs/luci-static/resources/pbr/status.js:241
 msgid "Running"
-msgstr "Laufend"
+msgstr "Läuft"
 
 #: applications/luci-app-pbr/htdocs/luci-static/resources/view/pbr/overview.js:81
 msgid "See the %sREADME%s for details."
@@ -677,7 +677,7 @@ msgstr "Status"
 
 #: applications/luci-app-pbr/htdocs/luci-static/resources/pbr/status.js:623
 msgid "Stop"
-msgstr "Stopp"
+msgstr "Stoppen"
 
 #: applications/luci-app-pbr/htdocs/luci-static/resources/pbr/status.js:255
 msgid "Stopped (Disabled)."

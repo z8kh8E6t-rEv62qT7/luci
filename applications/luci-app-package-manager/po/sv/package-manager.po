@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"PO-Revision-Date: 2026-08-13 09:17+0000\n"
-"Last-Translator: Jonatan Nyberg <nickwick@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-09-10 19:53+0000\n"
+"Last-Translator: Daniel Nylander <yeagersthlm@gmail.com>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/openwrt/"
 "luciapplicationspackage-manager/sv/>\n"
 "Language: sv\n"
@@ -10,7 +10,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.9.dev0\n"
+"X-Generator: Weblate 2026.9.1\n"
 
 #: applications/luci-app-package-manager/htdocs/luci-static/resources/view/package-manager.js:900
 #: applications/luci-app-package-manager/htdocs/luci-static/resources/view/package-manager.js:965
@@ -90,7 +90,7 @@ msgstr "Beroenden"
 
 #: applications/luci-app-package-manager/htdocs/luci-static/resources/view/package-manager.js:792
 #: applications/luci-app-package-manager/htdocs/luci-static/resources/view/package-manager.js:999
-#: applications/luci-app-package-manager/htdocs/luci-static/resources/view/package-manager.js:1303
+#: applications/luci-app-package-manager/htdocs/luci-static/resources/view/package-manager.js:1304
 msgid "Description"
 msgstr "Beskrivning"
 
@@ -205,8 +205,8 @@ msgstr "Installera paket manuellt"
 msgid "Needs upgrade"
 msgstr "Behöver uppgradering"
 
-#: applications/luci-app-package-manager/htdocs/luci-static/resources/view/package-manager.js:1294
-#: applications/luci-app-package-manager/htdocs/luci-static/resources/view/package-manager.js:1312
+#: applications/luci-app-package-manager/htdocs/luci-static/resources/view/package-manager.js:1295
+#: applications/luci-app-package-manager/htdocs/luci-static/resources/view/package-manager.js:1313
 msgid "Next page"
 msgstr "Nästa sida"
 
@@ -234,7 +234,7 @@ msgstr "Inte installerad"
 msgid "OK"
 msgstr "OK"
 
-#: applications/luci-app-package-manager/htdocs/luci-static/resources/view/package-manager.js:1300
+#: applications/luci-app-package-manager/htdocs/luci-static/resources/view/package-manager.js:1301
 msgid "Package name"
 msgstr "Paketnamn"
 
@@ -242,8 +242,8 @@ msgstr "Paketnamn"
 msgid "Package name or URL…"
 msgstr "Paketnamn eller URL…"
 
-#: applications/luci-app-package-manager/htdocs/luci-static/resources/view/package-manager.js:1292
-#: applications/luci-app-package-manager/htdocs/luci-static/resources/view/package-manager.js:1310
+#: applications/luci-app-package-manager/htdocs/luci-static/resources/view/package-manager.js:1293
+#: applications/luci-app-package-manager/htdocs/luci-static/resources/view/package-manager.js:1311
 msgid "Previous page"
 msgstr "Föregående sida"
 
@@ -287,7 +287,7 @@ msgstr "Återställ"
 
 #: applications/luci-app-package-manager/htdocs/luci-static/resources/view/package-manager.js:1114
 msgid "SHA256"
-msgstr "SHA-256"
+msgstr "SHA256"
 
 #: applications/luci-app-package-manager/htdocs/luci-static/resources/view/package-manager.js:976
 msgid "Save"
@@ -303,7 +303,7 @@ msgstr "Sparar konfigurationsdata…"
 msgid "Size"
 msgstr "Storlek"
 
-#: applications/luci-app-package-manager/htdocs/luci-static/resources/view/package-manager.js:1302
+#: applications/luci-app-package-manager/htdocs/luci-static/resources/view/package-manager.js:1303
 msgid "Size (%s)"
 msgstr "Storlek (%s)"
 
@@ -380,7 +380,7 @@ msgstr "Ladda upp paket…"
 
 #: applications/luci-app-package-manager/htdocs/luci-static/resources/view/package-manager.js:799
 #: applications/luci-app-package-manager/htdocs/luci-static/resources/view/package-manager.js:1006
-#: applications/luci-app-package-manager/htdocs/luci-static/resources/view/package-manager.js:1301
+#: applications/luci-app-package-manager/htdocs/luci-static/resources/view/package-manager.js:1302
 msgid "Version"
 msgstr "Version"
 
@@ -412,7 +412,7 @@ msgstr "inga"
 #: applications/luci-app-package-manager/htdocs/luci-static/resources/view/package-manager.js:995
 #: applications/luci-app-package-manager/htdocs/luci-static/resources/view/package-manager.js:1210
 msgid "unknown"
-msgstr "okänt"
+msgstr "okänd"
 
 #: applications/luci-app-package-manager/htdocs/luci-static/resources/view/package-manager.js:713
 #: applications/luci-app-package-manager/htdocs/luci-static/resources/view/package-manager.js:993
